@@ -5,6 +5,7 @@
   "description": "Advent of Code solutions with a browser-runnable index",
   "scripts": {
     "build": "node scripts/build.mjs",
+    "build:ci": "node scripts/build.mjs --fetch-titles",
     "dev": "node scripts/dev.mjs",
     "watch": "node scripts/build.mjs --watch",
     "serve": "node scripts/serve.mjs",

@@ -44,6 +44,9 @@ starts, so the page never loads a half-written `site/`.
 - **New solutions:** add the file, and the build picks it up. If the day has no
   cached title, the build fetches it from adventofcode.com and stores it in
   `web/titles.json`.
+- **Titles:** CI runs `npm run build:ci`, which retries titles that were
+  previously missing. If you push before the problem is live, the next push
+  after it goes live picks up the title.
 - **Deployed:** the Pages workflow rebuilds `site/` on every push to `main`, so
   the public site picks up committed changes automatically.
 - **Inputs:** puzzle inputs are gitignored and never shipped. Visitors paste
@@ -68,7 +71,10 @@ or use the **Load file** button.
 The `Build and deploy site` workflow runs on every push to `main` and on pull
 requests:
 
-- Pull requests run `npm ci` and `npm run build` to validate the site.
+- Pull requests run `npm ci` and `npm run build:ci` to validate the site.
 - Pushes to `main` also upload `site/` and deploy it to GitHub Pages.
+
+`build:ci` retries problem titles that were cached as missing, so a problem that
+goes live after your first push gets its title on the next push.
 
 In the repository settings, set Pages to deploy from **GitHub Actions**.
