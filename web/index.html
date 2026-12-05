@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Advent of Code · Solutions</title>
+    <meta
+      name="description"
+      content="An index of Advent of Code solutions that run in your browser."
+    />
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%E2%AD%90%3C/text%3E%3C/svg%3E"
+    />
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="#">
+        <span class="brand-star" aria-hidden="true">★</span>
+        <span class="brand-text">
+          <span class="brand-title">Advent of Code</span>
+          <span class="brand-sub">solutions index</span>
+        </span>
+      </a>
+      <div class="topbar-right">
+        <span id="stats" class="stats"></span>
+        <a
+          class="btn ghost"
+          id="repo-link"
+          href="https://github.com/aashutoshrathi/advent-of-code"
+          target="_blank"
+          rel="noreferrer"
+          >GitHub ↗</a
+        >
+      </div>
+    </header>
+
+    <main class="layout">
+      <aside class="sidebar">
+        <div class="search">
+          <input
+            id="search"
+            type="search"
+            placeholder="Search days, titles, languages…"
+            autocomplete="off"
+            spellcheck="false"
+            aria-label="Search solutions"
+          />
+        </div>
+        <nav id="years" class="years" aria-label="Solutions"></nav>
+        <p class="sidebar-note">
+          JavaScript and TypeScript solutions run locally in a sandboxed Web Worker.
+          Python and Rust solutions link to their source.
+        </p>
+      </aside>
+
+      <section id="detail" class="detail" aria-live="polite"></section>
+    </main>
+
+    <script type="module" src="app.js"></script>
+  </body>
+</html>

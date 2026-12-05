@@ -1,0 +1,16 @@
+{
+  "name": "advent-of-code",
+  "private": true,
+  "type": "module",
+  "description": "Advent of Code solutions with a browser-runnable index",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "dev": "node scripts/dev.mjs",
+    "watch": "node scripts/build.mjs --watch",
+    "serve": "node scripts/serve.mjs",
+    "titles": "node scripts/build.mjs --fetch-titles"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2"
+  }
+}
