@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" fill="none">
+  <defs>
+    <radialGradient id="greenGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#00CC66" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#00CC66" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="blueGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#6CB6FF" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#6CB6FF" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="32" height="32" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#1F2B3A"/>
+    </pattern>
+    <filter id="starGlow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="7" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <linearGradient id="cardBorder" x1="80" y1="400" x2="1120" y2="560" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2C3D52"/>
+      <stop offset="1" stop-color="#1F2B3A"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="630" fill="#0A0E13"/>
+  <rect width="1200" height="630" fill="url(#dots)" opacity="0.55"/>
+  <circle cx="120" cy="0" r="520" fill="url(#greenGlow)"/>
+  <circle cx="1120" cy="0" r="460" fill="url(#blueGlow)"/>
+
+  <path d="M0 -1 L0.2245 -0.309 L0.9511 -0.309 L0.3633 0.118 L0.5878 0.809 L0 0.382 L-0.5878 0.809 L-0.3633 0.118 L-0.9511 -0.309 L-0.2245 -0.309 Z"
+        transform="translate(1030 210) scale(100)" fill="#00CC66" opacity="0.07"/>
+
+  <path d="M0 -1 L0.2245 -0.309 L0.9511 -0.309 L0.3633 0.118 L0.5878 0.809 L0 0.382 L-0.5878 0.809 L-0.3633 0.118 L-0.9511 -0.309 L-0.2245 -0.309 Z"
+        transform="translate(104 100) scale(26)" fill="#3DFF9E" filter="url(#starGlow)"/>
+  <text x="152" y="96" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, sans-serif" font-size="28" font-weight="700" fill="#D8E3F0" letter-spacing="-0.5">ADVENT OF CODE</text>
+  <text x="152" y="122" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, sans-serif" font-size="13" font-weight="600" fill="#7F92A8" letter-spacing="3">SOLUTIONS INDEX</text>
+
+  <text x="80" y="230" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, sans-serif" font-size="68" font-weight="800" fill="#D8E3F0" letter-spacing="-2">Every solution.</text>
+  <text x="80" y="300" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, sans-serif" font-size="68" font-weight="800" fill="#3DFF9E" letter-spacing="-2">Runs in your browser.</text>
+  <text x="80" y="345" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, sans-serif" font-size="22" font-weight="400" fill="#7F92A8">Paste an input, hit run, see the answer.</text>
+
+  <rect x="80" y="400" width="1040" height="160" rx="18" fill="#0F151D" stroke="url(#cardBorder)"/>
+  <line x1="80" y1="438" x2="1120" y2="438" stroke="#1F2B3A"/>
+  <circle cx="106" cy="419" r="5" fill="#FF6B6B"/>
+  <circle cx="126" cy="419" r="5" fill="#FFB454"/>
+  <circle cx="146" cy="419" r="5" fill="#00CC66"/>
+
+  <text x="112" y="466" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, sans-serif" font-size="11" font-weight="700" fill="#7F92A8" letter-spacing="2">INPUT</text>
+  <text x="112" y="496" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="17" fill="#D8E3F0" xml:space="preserve">3   4</text>
+  <text x="112" y="520" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="17" fill="#D8E3F0" xml:space="preserve">4   3</text>
+  <text x="112" y="544" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="17" fill="#D8E3F0" xml:space="preserve">2   5</text>
+
+  <line x1="600" y1="456" x2="600" y2="548" stroke="#1F2B3A"/>
+
+  <text x="632" y="466" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, sans-serif" font-size="11" font-weight="700" fill="#7F92A8" letter-spacing="2">OUTPUT</text>
+  <text x="632" y="522" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="54" font-weight="700" fill="#3DFF9E">11</text>
+  <text x="632" y="548" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, sans-serif" font-size="15" fill="#7F92A8">Done in 2 ms</text>
+
+  <circle cx="1064" cy="500" r="18" fill="#00CC66" fill-opacity="0.12" stroke="#00CC66" stroke-opacity="0.35"/>
+  <path d="M1056 500 L1062 506 L1072 494" stroke="#3DFF9E" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+
+  <circle cx="88" cy="594" r="4" fill="#00CC66"/>
+  <text x="100" y="600" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, sans-serif" font-size="18" font-weight="600" fill="#7F92A8">aoc.aashutosh.dev</text>
+  <text x="1120" y="600" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, sans-serif" font-size="18" fill="#7F92A8">2022 · 2023 · 2024 · 2026</text>
+</svg>

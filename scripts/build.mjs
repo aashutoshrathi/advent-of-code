@@ -363,8 +363,9 @@ async function buildOnce() {
     years,
   };
 
-  for (const file of ["index.html", "app.js", "style.css", "worker.js"]) {
-    fs.copyFileSync(path.join(WEB_DIR, file), path.join(SITE_DIR, file));
+  for (const entry of fs.readdirSync(WEB_DIR, { withFileTypes: true })) {
+    if (!entry.isFile() || entry.name === "titles.json") continue;
+    fs.copyFileSync(path.join(WEB_DIR, entry.name), path.join(SITE_DIR, entry.name));
   }
 
   fs.writeFileSync(path.join(SITE_DIR, "manifest.json"), JSON.stringify(manifest, null, 2) + "\n");
